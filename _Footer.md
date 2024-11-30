@@ -1,0 +1,1 @@
+WeirdCase | v1.0.0 | © 2024. All rights reserved.
